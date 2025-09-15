@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-files-path name="my_images" path="HopeApp/" />
+    <external-files-path name="HopeApp" path="HopeApp/" />
+    <cache-path name="cache" path="/" />
+
+        <external-path name="external_files" path="."/>
+        <cache-path name="cache_files" path="."/>
+
+</paths>
