@@ -138,10 +138,12 @@ public interface ApiService {
             @Part("remarks") RequestBody remarks,
             @Part("amount_donated") RequestBody amountDonated,
             @Part("amount_used") RequestBody amountUsed,
-            @Part("item_description") RequestBody itemDescription, // Make sure this matches PHP
+            @Part("item_description") RequestBody itemDescription,
             @Part("quantity") RequestBody quantity,
+            @Part("unitBody") RequestBody selectedUnit,   // ✅ add here
             @Part MultipartBody.Part file
     );
+
 
 
     // Generate PDF receipt

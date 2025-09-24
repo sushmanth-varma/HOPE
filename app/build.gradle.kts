@@ -83,6 +83,7 @@ dependencies {
 
     // RecyclerView
     implementation("androidx.recyclerview:recyclerview:1.3.1")
+    implementation ("com.android.billingclient:billing:6.1.0")
 
     // Twilio SDK
     implementation("com.twilio.sdk:twilio:9.3.0")
